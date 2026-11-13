@@ -149,7 +149,7 @@ This will provide both local and public URLs for blog preview.
 If you want to regenerate PNGs from existing .mmd files (e.g., to change scale):
 
 ```bash
-# Regenerate all diagrams with default scale (2x)
+# Regenerate all diagrams with default scale (3x)
 just diagrams-regen
 
 # Regenerate with custom scale
