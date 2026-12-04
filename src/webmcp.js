@@ -35,7 +35,7 @@ function registerTools() {
       type: "object",
       properties: {
         query: { type: "string", description: "Search term to match in title, description, conference name, or tags" },
-        status: { type: "string", description: "Filter by status: accepted (upcoming) or completed" },
+        status: { type: "string", description: "Filter by status: completed (the only status the site publishes)" },
         type: { type: "string", description: "Filter by type: talk, workshop, or keynote" },
       },
     },
