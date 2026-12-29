@@ -113,6 +113,11 @@ const config = {
         },
         items: [
           {
+            href: "https://learn-ai.cloudrumble.net",
+            label: "Learn AI",
+            position: "left",
+          },
+          {
             to: "/talks",
             label: "Talks",
             position: "left",
