@@ -1,5 +1,18 @@
 [
   {
+    "name": "Learn AI",
+    "description": "How large language models work, step by step",
+    "url": "https://github.com/Piotr1215/learn-ai",
+    "site": "https://learn-ai.cloudrumble.net",
+    "tags": [
+      "AI",
+      "Course",
+      "Interactive"
+    ],
+    "category": "web",
+    "pinned": true
+  },
+  {
     "name": "Cloud Rumble",
     "description": "Source for my homepage cloudrumble.net. Docs, blogs, tips & tricks.",
     "stars": 57,

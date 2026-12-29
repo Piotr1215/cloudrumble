@@ -83,6 +83,7 @@ function registerTools() {
         description: p.description,
         stars: p.stars,
         url: p.url,
+        ...(p.site && { site: p.site }),
         tags: p.tags,
         category: p.category,
         ...(p.installCommand && { installCommand: p.installCommand }),

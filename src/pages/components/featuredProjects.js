@@ -2,6 +2,7 @@ import React from "react";
 import Link from "@docusaurus/Link";
 const projectsData = require("../../data/projects.json");
 
+// A project with a site of its own opens there. Its url stays the repository, where the stars are counted.
 // Get pinned projects (3) and latest by stars (3)
 const pinnedProjects = projectsData.filter(p => p.pinned).slice(0, 3);
 const latestProjects = projectsData
@@ -40,7 +41,7 @@ export default function FeaturedProjects() {
                 {pinnedProjects.map((project, idx) => (
                   <Link
                     key={idx}
-                    href={project.url}
+                    href={project.site || project.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block hover:bg-gray-800 px-2 py-2 rounded transition-colors group hover:no-underline"
@@ -52,7 +53,7 @@ export default function FeaturedProjects() {
                           <span className="text-cyan-600 dark:text-cyan-400 font-semibold group-hover:text-cyan-300">
                             {project.name}
                           </span>
-                          {project.stars && (
+                          {project.stars > 0 && (
                             <span className="text-yellow-400 text-xs">
                               ⭐ {project.stars}
                             </span>
@@ -88,7 +89,7 @@ export default function FeaturedProjects() {
                 {latestProjects.map((project, idx) => (
                   <Link
                     key={idx}
-                    href={project.url}
+                    href={project.site || project.url}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block hover:bg-gray-800 px-2 py-2 rounded transition-colors group hover:no-underline"
@@ -100,7 +101,7 @@ export default function FeaturedProjects() {
                           <span className="text-cyan-600 dark:text-cyan-400 font-semibold group-hover:text-cyan-300">
                             {project.name}
                           </span>
-                          {project.stars && (
+                          {project.stars > 0 && (
                             <span className="text-yellow-400 text-xs">
                               ⭐ {project.stars}
                             </span>

@@ -16,7 +16,7 @@ const ProjectCard = ({ project }) => {
 
   return (
     <a
-      href={project.url}
+      href={project.site || project.url}
       target="_blank"
       rel="noopener noreferrer"
       className="terminal-card group block no-underline"
