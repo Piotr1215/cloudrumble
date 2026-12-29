@@ -12,7 +12,7 @@ This site also exposes WebMCP tools (navigator/document.modelContext) so in-brow
 - [Talks](https://cloudrumble.net/talks): conference talks and workshops, with recordings and slides where available
 - [Projects](https://cloudrumble.net/projects): open source projects with descriptions and GitHub links
 - [Videos](https://cloudrumble.net/youtube): YouTube videos
-- [Learn AI](https://learn-ai.cloudrumble.net): an interactive course that explains step by step how large language models work
+- [Learn AI](https://learn-ai.cloudrumble.net): an interactive course on how large language models work
 
 ## Links
 

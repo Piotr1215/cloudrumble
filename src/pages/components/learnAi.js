@@ -15,9 +15,9 @@ export default function LearnAi() {
             <img src={useBaseUrl("/img/learn-ai.svg")} alt="" width="120" height="120" className="flex-shrink-0" />
             <div className="flex-1 text-center md:text-left">
               <h2 className="text-2xl font-bold text-green-600 dark:text-green-400 mb-1">Learn AI</h2>
-              <p className="text-lg text-gray-900 dark:text-white mb-1">How large language models work, step by step</p>
+              <p className="text-lg text-gray-900 dark:text-white mb-1">An interactive course on how large language models work</p>
               <p className="text-sm text-gray-600 dark:text-gray-400 mb-0">
-                An interactive course where you do each step yourself. No prerequisites.
+                You do each step yourself. No prerequisites.
               </p>
             </div>
             <span className="flex-shrink-0 whitespace-nowrap rounded-md bg-green-500 px-5 py-3 font-semibold text-black transition-colors group-hover:bg-green-400">
